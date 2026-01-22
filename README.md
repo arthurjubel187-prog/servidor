@@ -1,2 +1,2 @@
 # servidor
-serve de cobblemon
+serve dragão
